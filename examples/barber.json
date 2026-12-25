@@ -1,0 +1,10 @@
+{"style":"luxe","demo":true,
+ "business":{"name":"Ironwood Barbers","trade":"Barbershop","town":"Austin","phone":"(512) 555-0177","whatsapp":"15125550177","address":"South Congress, Austin, TX","hours":[["Tue – Fri","10am – 8pm"],["Saturday","9am – 5pm"],["Sun – Mon","Closed"]],"rating":{"score":5.0,"count":96,"source":"Google"}},
+ "hero":{"eyebrow":"South Congress, Austin","headline":"Sharp cuts. Hot towels. No rush.","sub":"Classic and modern men's grooming in a shop built for taking your time.","image":"unsplash:1585747860715-2ba37e788b70","cta_primary":{"label":"Book a chair","href":"https://wa.me/15125550177?text=Hi%2C%20I%27d%20like%20to%20book","icon":"calendar"},"card_label":"Walk-ins welcome"},
+ "highlights":["Skin fades","Beard sculpting","Hot towel shaves"],
+ "services_meta":{"kicker":"Services","title":"The menu"},
+ "services":[{"title":"Signature cut","text":"Consultation, cut, wash and style.","image":"unsplash:1599351431202-1e0f0137899a","price":"$40"},
+   {"title":"Hot towel shave","text":"Straight razor, hot towels, cold finish.","image":"unsplash:1503951914875-452162b0f3f1","price":"$35"},
+   {"title":"Beard trim & shape","text":"Line-up, shape and conditioning oil.","image":"unsplash:1621605815971-fbc98d665033","price":"$25"}],
+ "about":{"kicker":"The shop","heading":"An old-school barbershop, done properly","text":["Leather chairs, good conversation and barbers who care about the details."],"image":"unsplash:1503951914875-452162b0f3f1","points":["Appointments or walk-ins","Complimentary drink with every cut"]},
+ "cta":{"heading":"Your chair is ready","text":"Book ahead or walk in.","button":"Call to book"}}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Proposal — Website for {{BUSINESS}}</title>
+<style>
+  :root{--brand:{{AGENCY_BRAND_COLOUR or #1f3a5f}};--ink:#1b1f24;--muted:#5b6470;--soft:#f4f6f9}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);line-height:1.6;background:var(--soft)}
+  .page{max-width:760px;margin:32px auto;background:#fff;border-radius:16px;padding:40px 32px;box-shadow:0 4px 24px rgba(0,0,0,.06)}
+  h1{margin:0 0 4px;font-size:30px} .sub{color:var(--muted);margin:0 0 28px}
+  h2{font-size:19px;margin:28px 0 8px;color:var(--brand)}
+  ul{padding-left:20px} li{margin:4px 0}
+  table{width:100%;border-collapse:collapse;margin:8px 0} td{padding:10px 0;border-bottom:1px solid #e6e9ee} td:last-child{text-align:right;font-weight:600}
+  .total td{border-bottom:0;font-size:18px}
+  .cta{background:var(--brand);color:#fff;border-radius:12px;padding:20px;margin-top:28px}
+  .cta a{color:#fff;font-weight:700}
+  .small{color:var(--muted);font-size:14px}
+  @media print{body{background:#fff}.page{box-shadow:none;margin:0}}
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Website for {{BUSINESS}}</h1>
+  <p class="sub">Prepared by {{AGENCY_OWNER_NAME}}, {{AGENCY_NAME}} · {{DATE}} · Valid for 30 days</p>
+
+  <h2>What you get</h2>
+  <ul>
+    <li>The website you've seen in your preview ({{DEMO_URL}}), finished with your own photos and wording</li>
+    <li>{{INCLUDE_1 e.g. "Up to 5 pages"}}</li>
+    <li>{{INCLUDE_2 e.g. "Works perfectly on phones, with tap-to-call and WhatsApp buttons"}}</li>
+    <li>{{INCLUDE_3 e.g. "Connected to your own domain (yourbusiness.com) with HTTPS"}}</li>
+    <li>{{INCLUDE_4 e.g. "Two rounds of changes before launch"}}</li>
+  </ul>
+
+  <h2>Price</h2>
+  <table>
+    <tr><td>{{PACKAGE_NAME}}</td><td>{{PRICE}}</td></tr>
+    <tr><td>{{OPTIONAL_ADDON e.g. "Care plan (optional): updates, hosting management"}}</td><td>{{ADDON_PRICE}}/month</td></tr>
+    <tr class="total"><td>Total today</td><td>{{TOTAL}}</td></tr>
+  </table>
+  <p class="small">{{TAX_NOTE e.g. "No VAT charged" / "Prices include VAT"}}</p>
+
+  <h2>Timeline</h2>
+  <ol>
+    <li>You say yes and pay the {{DEPOSIT_PERCENT}}% deposit ({{DEPOSIT_AMOUNT}}).</li>
+    <li>You send your photos, logo and any wording changes.</li>
+    <li>Your site is live within {{DAYS}} days of receiving them.</li>
+    <li>You pay the remaining {{BALANCE_AMOUNT}} at launch.</li>
+  </ol>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Your domain is registered in your name — you own it.</li>
+    <li>{{OWNERSHIP_LINE e.g. "Once paid in full, the website is yours."}}</li>
+    <li>Full terms are in the short agreement attached.</li>
+  </ul>
+
+  <div class="cta">
+    <strong>Ready to go?</strong> Reply "yes" on WhatsApp (<a href="https://wa.me/{{AGENCY_WHATSAPP_DIGITS}}?text={{YES_PREFILL_URLENCODED}}">tap here</a>) or by email to <a href="mailto:{{AGENCY_EMAIL}}">{{AGENCY_EMAIL}}</a>, and I'll send the deposit invoice.
+  </div>
+</div>
+</body>
+</html>

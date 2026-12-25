@@ -1,0 +1,45 @@
+{
+  "agency_name": "Brightfront Web",
+  "owner_name": "Sam Example",
+  "owner_first_name": "Sam",
+  "email": "sam@example.com",
+  "phone_display": "+1 512 555 0142",
+  "whatsapp_digits": "15125550142",
+  "postal_address": "PO Box 0000, Austin, TX 78701, USA",
+  "city": "Austin",
+  "country": "US",
+  "compliance_region": "US",
+  "currency": "USD",
+  "currency_symbol": "$",
+  "tax_id": "",
+  "tax_rate": 0,
+  "tax_note": "",
+  "packages": [
+    {
+      "name": "Website + care",
+      "price": 300,
+      "monthly": 40,
+      "desc": "This site, finished and live on your own domain.",
+      "features": [
+        "Your photos, logo and wording",
+        "Your own .com domain set up",
+        "Hosting, updates and small edits included",
+        "Cancel the monthly any time"
+      ]
+    }
+  ],
+  "care_plan": {
+    "price": 40,
+    "desc": "Hosting, security, small edits and updates, monthly check."
+  },
+  "deposit_percent": 50,
+  "due_days": 7,
+  "delivery_days": 7,
+  "payment_methods": [
+    "Card or Apple Pay: payment link on request",
+    "Bank transfer (ACH): details on request",
+    "Zelle"
+  ],
+  "daily_site_target": 3,
+  "tracker": "tracker.csv"
+}

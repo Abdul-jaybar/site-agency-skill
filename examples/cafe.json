@@ -1,0 +1,12 @@
+{"style":"warm","demo":true,
+ "business":{"name":"Juniper Street Coffee","trade":"Café","town":"Austin","phone":"(512) 555-0123","address":"Juniper St, Austin, TX","hours":[["Mon – Fri","6:30am – 4pm"],["Sat – Sun","7:30am – 3pm"]],"rating":{"score":4.8,"count":312,"source":"Google"}},
+ "hero":{"eyebrow":"East Austin","headline":"Slow coffee, warm pastries, good mornings.","sub":"A neighborhood café pouring single-origin espresso and baking fresh every morning.","image":"unsplash:1509042239860-f550ce710b93","cta_primary":{"label":"See the menu","href":"#services","icon":"coffee"},"cta_secondary":{"label":"Get directions","href":"#contact","icon":"pin"}},
+ "highlights":["Baked fresh daily","Oat & almond milk","Laptop-friendly"],
+ "services_meta":{"kicker":"On the menu","title":"Morning favorites"},
+ "services":[{"title":"Espresso & lattes","text":"House blend or single origin, pulled to order.","image":"unsplash:1495474472287-4d71bcdd2085","price":"from $3.50"},
+   {"title":"Fresh croissants","text":"Butter, almond and chocolate, out of the oven by 7am.","image":"unsplash:1555507036-ab1f4038808a","price":"from $3.75"},
+   {"title":"Weekend pancakes","text":"Stacked high with maple and seasonal fruit.","image":"unsplash:1567620905732-2d1ec7ab7445","price":"$11"}],
+ "about":{"kicker":"Our place","heading":"Your corner table is waiting","text":["Big windows, plants everywhere and a playlist you'll ask about. Stay for one cup or the whole morning."],"image":"unsplash:1554118811-1e0d58224f24","points":["Free Wi-Fi","Dog-friendly patio","Pastries baked on site"]},
+ "gallery":["unsplash:1501339847302-ac426a4a7cbb","unsplash:1509440159596-0249088772ff","unsplash:1517433670267-08bbd4be890f"],
+ "gallery_meta":{"kicker":"Inside","title":"Come on in"},
+ "cta":{"heading":"See you tomorrow morning?","text":"Open from 6:30am on weekdays.","button":"Call the café"}}

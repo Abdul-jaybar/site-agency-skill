@@ -1,0 +1,52 @@
+{
+  "style": "bold",
+  "demo": true,
+  "slug": "harbor-lane-plumbing-austin",
+  "business": {
+    "name": "Harbor Lane Plumbing",
+    "trade": "Plumber",
+    "town": "Austin",
+    "areas": ["Austin", "Round Rock", "Pflugerville", "Cedar Park", "Georgetown"],
+    "phone": "(512) 555-0199",
+    "whatsapp": "15125550199",
+    "email": "hello@example.com",
+    "hours": [["Mon – Fri", "7am – 7pm"], ["Saturday", "8am – 4pm"], ["Sunday", "Emergencies only"]],
+    "rating": {"score": 4.9, "count": 127, "source": "Google"}
+  },
+  "hero": {
+    "eyebrow": "Serving Austin & nearby",
+    "headline": "Leaks, clogs & water heaters — fixed today.",
+    "sub": "Local, licensed plumbers who show up on time, explain the fix and charge what they quoted.",
+    "image": "unsplash:1607472586893-edb57bdc0e39",
+    "card_label": "Plumbing problem? Call now"
+  },
+  "highlights": ["Upfront quotes", "Same-day visits", "Clean, tidy work"],
+  "stats": [{"value": "4.9★", "label": "127 Google reviews"}, {"value": "Same day", "label": "Most call-outs"}, {"value": "5 towns", "label": "Across the Austin area"}],
+  "services": [
+    {"title": "Leak repair", "text": "Dripping taps to burst pipes, found fast and fixed properly.", "image": "unsplash:1542013936693-884638332954"},
+    {"title": "Drain cleaning", "text": "Sinks, showers, toilets and main lines cleared without the mess.", "image": "unsplash:1523413651479-597eb2da0ad6"},
+    {"title": "Water heaters", "text": "Repairs and replacements, tank or tankless, with no cold mornings.", "image": "unsplash:1558618666-fcd25c85cd64"},
+    {"title": "Bathroom plumbing", "text": "Showers, toilets and vanities installed for remodels big and small.", "image": "unsplash:1584622650111-993a426fbf0a"}
+  ],
+  "about": {
+    "kicker": "Why Harbor Lane",
+    "heading": "The plumber you'll keep on speed dial",
+    "text": ["We're a local team that treats your home like our own: shoe covers on, clear prices before we start, and a clean space when we leave."],
+    "points": ["Quote agreed before any work starts", "Text updates when we're on the way", "Work tidied up and explained"],
+    "image": "unsplash:1620626011761-996317b8d101"
+  },
+  "steps": [
+    {"title": "Call or text", "text": "Tell us what's wrong. Send a photo if you can."},
+    {"title": "Get a clear quote", "text": "We look, explain the fix and give you a price."},
+    {"title": "Fixed, done", "text": "We do the job and leave the place clean."}
+  ],
+  "gallery": ["unsplash:1584622650111-993a426fbf0a", "unsplash:1585704032915-c3400ca199e7", "unsplash:1552321554-5fefe8c9ef14", "unsplash:1607472586893-edb57bdc0e39", "unsplash:1620626011761-996317b8d101"],
+  "reviews": [
+    {"text": "[CHECK: paste a real 5-star review, word for word]", "name": "First name L.", "source": "Google"}
+  ],
+  "faq": [
+    {"q": "Do you charge for a quote?", "a": "No. We'll tell you the price before we start."},
+    {"q": "Which areas do you cover?", "a": "Austin, Round Rock, Pflugerville, Cedar Park and Georgetown."}
+  ],
+  "cta": {"heading": "Water where it shouldn't be?", "text": "Call now and we'll tell you how soon we can be there."}
+}

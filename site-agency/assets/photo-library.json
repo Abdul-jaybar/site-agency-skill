@@ -1,0 +1,469 @@
+{
+ "_about": "Free Unsplash photos (Unsplash License: free for commercial use, no attribution required). Photos load from Unsplash and are not stored here. Each id was checked when it was added (December 2026), so check again that a photo loads and fits before you use it. Use with scripts/build_site.py as \"unsplash:<id>\". In a demo they are samples; swap in the client's own photos after the sale.",
+ "plumbing": [
+  {
+   "id": "1607472586893-edb57bdc0e39",
+   "note": "copper and steel pipes on brick wall",
+   "hero": true
+  },
+  {
+   "id": "1542013936693-884638332954",
+   "note": "chrome kitchen tap, water splashing",
+   "hero": true
+  },
+  {
+   "id": "1585704032915-c3400ca199e7",
+   "note": "close-up of chrome taps over basin"
+  },
+  {
+   "id": "1584622650111-993a426fbf0a",
+   "note": "modern bathroom, glass shower"
+  },
+  {
+   "id": "1620626011761-996317b8d101",
+   "note": "bright bathroom with freestanding bath"
+  },
+  {
+   "id": "1552321554-5fefe8c9ef14",
+   "note": "white bathroom basin with plants"
+  },
+  {
+   "id": "1523413651479-597eb2da0ad6",
+   "note": "white tiles and sink tap"
+  },
+  {
+   "id": "1558618666-fcd25c85cd64",
+   "note": "tradesman brazing a pipe"
+  },
+  {
+   "id": "1581244277943-fe4a9c777189",
+   "note": "set of tool bits on dark cloth"
+  }
+ ],
+ "electrical": [
+  {
+   "id": "1621905251189-08b45d6a269e",
+   "note": "electrician in hard hat working on panel",
+   "hero": true
+  },
+  {
+   "id": "1621905252507-b35492cc74b4",
+   "note": "electrician portrait, arms crossed"
+  },
+  {
+   "id": "1621905251918-48416bd8575a",
+   "note": "electrician testing a meter"
+  },
+  {
+   "id": "1558002038-1055907df827",
+   "note": "smart lock and phone app"
+  },
+  {
+   "id": "1581244277943-fe4a9c777189",
+   "note": "set of tool bits on dark cloth"
+  }
+ ],
+ "roofing": [
+  {
+   "id": "1632759145351-1d592919f522",
+   "note": "roofer on brick house roof, ladder",
+   "hero": true
+  },
+  {
+   "id": "1635424710928-0544e8512eae",
+   "note": "roofer with harness on shingle roof",
+   "hero": true
+  },
+  {
+   "id": "1572120360610-d971b9d7767c",
+   "note": "house with porch in autumn"
+  }
+ ],
+ "building": [
+  {
+   "id": "1504307651254-35680f356dfd",
+   "note": "builders on site from above",
+   "hero": true
+  },
+  {
+   "id": "1541888946425-d81bb19240f5",
+   "note": "team standing on large building site"
+  },
+  {
+   "id": "1503387762-592deb58ef4e",
+   "note": "hands drawing building plans"
+  },
+  {
+   "id": "1589939705384-5185137a7f0f",
+   "note": "carpenter cutting timber in workshop"
+  },
+  {
+   "id": "1505798577917-a65157d3320a",
+   "note": "tradesman using mitre saw in new kitchen"
+  },
+  {
+   "id": "1600566753190-17f0baa2a6c3",
+   "note": "modern timber-clad house",
+   "hero": true
+  },
+  {
+   "id": "1600585154340-be6161a56a0c",
+   "note": "modern house at dusk, lit windows",
+   "hero": true
+  },
+  {
+   "id": "1568605114967-8130f3a36994",
+   "note": "large family home at dusk"
+  },
+  {
+   "id": "1512917774080-9991f1c4c750",
+   "note": "white villa with pool"
+  }
+ ],
+ "kitchens_interiors": [
+  {
+   "id": "1600585152220-90363fe7e115",
+   "note": "white kitchen with island and stools",
+   "hero": true
+  },
+  {
+   "id": "1564540586988-aa4e53c3d799",
+   "note": "dark modern kitchen"
+  },
+  {
+   "id": "1484154218962-a197022b5858",
+   "note": "white kitchen with pendant lights"
+  },
+  {
+   "id": "1556911220-bff31c812dba",
+   "note": "white kitchen worktop with food"
+  },
+  {
+   "id": "1600607687939-ce8a6c25118c",
+   "note": "open-plan living room"
+  },
+  {
+   "id": "1590725140246-20acdee442be",
+   "note": "timber A-frame interior"
+  },
+  {
+   "id": "1595846519845-68e298c2edd8",
+   "note": "living room with teal chairs"
+  },
+  {
+   "id": "1513694203232-719a280e022f",
+   "note": "minimal living room with sofa"
+  },
+  {
+   "id": "1615874959474-d609969a20ed",
+   "note": "cosy bedroom with plants"
+  }
+ ],
+ "painting": [
+  {
+   "id": "1562259949-e8e7689d7828",
+   "note": "paint roller on wall, light blue",
+   "hero": true
+  },
+  {
+   "id": "1574359411659-15573a27fd0c",
+   "note": "painters on ladders, purple house"
+  },
+  {
+   "id": "1595814433015-e6f5ce69614e",
+   "note": "two painters' legs, paint-splattered jeans"
+  }
+ ],
+ "landscaping": [
+  {
+   "id": "1558904541-efa843a96f01",
+   "note": "fresh green lawn close-up",
+   "hero": true
+  },
+  {
+   "id": "1416879595882-3373a0480b5b",
+   "note": "soil and trowel, gardening"
+  },
+  {
+   "id": "1523348837708-15d4a09cfac2",
+   "note": "seedlings in pots from above"
+  }
+ ],
+ "cleaning": [
+  {
+   "id": "1581578731548-c64695cc6952",
+   "note": "cleaner wiping window shutters",
+   "hero": true
+  },
+  {
+   "id": "1527515637462-cff94eecc1ac",
+   "note": "vacuum on carpet with confetti"
+  },
+  {
+   "id": "1563453392212-326f5e854473",
+   "note": "gloved hand with yellow spray bottle",
+   "hero": true
+  },
+  {
+   "id": "1584820927498-cfe5211fd8bf",
+   "note": "hands putting on blue gloves"
+  },
+  {
+   "id": "1585421514738-01798e348b17",
+   "note": "blue gloved hands making a heart"
+  }
+ ],
+ "auto": [
+  {
+   "id": "1625047509248-ec889cbff17f",
+   "note": "car engine bay close-up",
+   "hero": true
+  },
+  {
+   "id": "1619642751034-765dfdf7c58e",
+   "note": "mechanic hands with wrench"
+  },
+  {
+   "id": "1487754180451-c456f719a1fc",
+   "note": "topping up engine oil"
+  }
+ ],
+ "cafe": [
+  {
+   "id": "1509042239860-f550ce710b93",
+   "note": "latte art cups with plants",
+   "hero": true
+  },
+  {
+   "id": "1495474472287-4d71bcdd2085",
+   "note": "friends toasting latte cups"
+  },
+  {
+   "id": "1501339847302-ac426a4a7cbb",
+   "note": "cafe interior with CAFE sign",
+   "hero": true
+  },
+  {
+   "id": "1554118811-1e0d58224f24",
+   "note": "bright cafe interior with plants"
+  },
+  {
+   "id": "1567620905732-2d1ec7ab7445",
+   "note": "pancake stack with syrup"
+  }
+ ],
+ "bakery": [
+  {
+   "id": "1509440159596-0249088772ff",
+   "note": "rustic sourdough loaves with wheat",
+   "hero": true
+  },
+  {
+   "id": "1517433670267-08bbd4be890f",
+   "note": "bakery display counter full of bread",
+   "hero": true
+  },
+  {
+   "id": "1555507036-ab1f4038808a",
+   "note": "croissants with flour dusting"
+  }
+ ],
+ "restaurant": [
+  {
+   "id": "1517248135467-4c7edcad34c4",
+   "note": "dark moody restaurant dining room",
+   "hero": true
+  },
+  {
+   "id": "1414235077428-338989a2e8c0",
+   "note": "fine dining plate, wine glasses",
+   "hero": true
+  },
+  {
+   "id": "1555396273-367ea4eb4db5",
+   "note": "airy restaurant with high ceilings"
+  },
+  {
+   "id": "1504674900247-0877df9cc836",
+   "note": "dishes from above with chillies"
+  },
+  {
+   "id": "1565299624946-b28f40a0ae38",
+   "note": "pizza on board"
+  },
+  {
+   "id": "1512621776951-a57141f2eefd",
+   "note": "colourful salad bowl"
+  },
+  {
+   "id": "1612929633738-8fe44f7ec841",
+   "note": "stir-fried noodles on black plate",
+   "hero": true
+  },
+  {
+   "id": "1598515214211-89d3c73ae83b",
+   "note": "grilled chicken with vegetables",
+   "hero": true
+  },
+  {
+   "id": "1533089860892-a7c6f0a88666",
+   "note": "egg and toast breakfast plate",
+   "hero": true
+  },
+  {
+   "id": "1582878826629-29b7ad1cdc43",
+   "note": "beef pho bowl",
+   "hero": true
+  },
+  {
+   "id": "1525351484163-7529414344d8",
+   "note": "egg on toast",
+   "hero": true
+  },
+  {
+   "id": "1574894709920-11b28e7367e3",
+   "note": "lasagna on plate",
+   "hero": true
+  },
+  {
+   "id": "1529006557810-274b9b2fc783",
+   "note": "gyro pitas with fries",
+   "hero": true
+  },
+  {
+   "id": "1555939594-58d7cb561ad1",
+   "note": "mixed kebab platter",
+   "hero": true
+  },
+  {
+   "id": "1598110750624-207050c4f28c",
+   "note": "tray of pistachio baklava",
+   "hero": true
+  },
+  {
+   "id": "1497034825429-c343d7c6a68f",
+   "note": "ice cream cone, yellow background",
+   "hero": true
+  },
+  {
+   "id": "1501443762994-82bd5dace89a",
+   "note": "ice cream cones with berries",
+   "hero": true
+  }
+ ],
+ "barber": [
+  {
+   "id": "1585747860715-2ba37e788b70",
+   "note": "barbershop interior, brick and chairs",
+   "hero": true
+  },
+  {
+   "id": "1599351431202-1e0f0137899a",
+   "note": "barber doing skin fade with clippers",
+   "hero": true
+  },
+  {
+   "id": "1503951914875-452162b0f3f1",
+   "note": "client getting hot towel shave"
+  },
+  {
+   "id": "1621605815971-fbc98d665033",
+   "note": "barber tools on dark mat"
+  }
+ ],
+ "salon_beauty": [
+  {
+   "id": "1560066984-138dadb4c035",
+   "note": "monochrome salon interior",
+   "hero": true
+  },
+  {
+   "id": "1521590832167-7bcbfaa6381f",
+   "note": "bright salon with pink chairs"
+  },
+  {
+   "id": "1522337360788-8b13dee7a37e",
+   "note": "woman with flowing hair, pink wall"
+  },
+  {
+   "id": "1604654894610-df63bc536371",
+   "note": "manicured nails, dark polish",
+   "hero": true
+  },
+  {
+   "id": "1570172619644-dfd03ed5d881",
+   "note": "facial treatment with brush"
+  },
+  {
+   "id": "1503236823255-94609f598e71",
+   "note": "makeup brush in powder"
+  },
+  {
+   "id": "1556228578-0d85b1a4d571",
+   "note": "skincare products on tiles"
+  }
+ ],
+ "spa_massage": [
+  {
+   "id": "1544161515-4ab6ce6db874",
+   "note": "massage with oil",
+   "hero": true
+  },
+  {
+   "id": "1600334089648-b0d9d3028eb2",
+   "note": "hot stone massage with flowers"
+  },
+  {
+   "id": "1600857544200-b2f666a9a2ec",
+   "note": "handmade soaps with lavender"
+  }
+ ],
+ "dental_clinic": [
+  {
+   "id": "1629909613654-28e377c37b09",
+   "note": "bright modern dental surgery",
+   "hero": true
+  },
+  {
+   "id": "1588776814546-1ffcf47267a5",
+   "note": "dentist reviewing x-rays"
+  },
+  {
+   "id": "1606811971618-4486d14f3f99",
+   "note": "dental check-up close-up"
+  }
+ ],
+ "fitness": [
+  {
+   "id": "1534438327276-14e5300c3a48",
+   "note": "gym with dumbbell racks",
+   "hero": true
+  },
+  {
+   "id": "1571019613454-1cb2f99b2d8b",
+   "note": "woman doing sit-ups in bright studio"
+  }
+ ],
+ "pets": [
+  {
+   "id": "1516734212186-a967f81ad0d7",
+   "note": "happy golden retriever being groomed",
+   "hero": true
+  }
+ ],
+ "office_professional": [
+  {
+   "id": "1497366216548-37526070297c",
+   "note": "clean modern office corridor",
+   "hero": true
+  },
+  {
+   "id": "1600880292203-757bb62b4baf",
+   "note": "two colleagues high-fiving at desk"
+  },
+  {
+   "id": "1517292987719-0369a794ec0f",
+   "note": "phone and laptop on desk"
+  }
+ ]
+}

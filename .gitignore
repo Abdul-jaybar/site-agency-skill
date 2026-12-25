@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+node_modules/
+
+# Your own agency data. Keep it out of any public copy.
+/agency.json
+/agency/
+/tracker.csv
+/leads*.csv
+/maps-check*.csv
+/outreach/
+/invoices/
+/sites/
